@@ -75,7 +75,7 @@ Simple-Counter/
 
 ## 👨‍💻 Autor
 
-Creado con ❤️ por **[Maicol Smith Moreno Aguirre](https://github.com/devMaiiCol06)**  
+Creado con ❤️ por **[Maicol Smith Moreno Aguirre](https://github.com/devMaiiCol06)** & **[Jóvenes creaTIvos](https://jovenes.tocaunavida.org/)**
 Si te gustó este proyecto, no olvides darle una ⭐ en el repositorio.  
 
 ---
